@@ -368,7 +368,7 @@
           "url": "https://www.gov.ca.gov/2026/09/21/governor-newsom-signs-most-comprehensive-data-center-laws-in-the-nation-providing-communities-more-control-on-water-electricity-and-land-use/"
         }
       ],
-      "lastUpdated": "2026-11-09",
+      "lastUpdated": "2026-11-16",
       "tags": [
         "active_restrictions",
         "local_restrictions"
@@ -496,9 +496,9 @@
           "countyFips": "06001",
           "type": "moratorium",
           "status": "active",
-          "date": "2026-10-06",
-          "description": "City Council voted unanimously on October 6, 2026 to enact a 45-day moratorium on new data center development, effective immediately and extendable by another 45 days, while staff study energy, water, public health and environmental impacts.",
-          "url": "https://oaklandnorth.net/2026/10/07/oakland-city-council-approves-45-day-moratorium-on-data-centers/"
+          "date": "2026-11-10",
+          "description": "City Council voted November 10, 2026 to extend the emergency data center moratorium first adopted October 6, 2026 by 10 months and 15 days under Government Code Section 65858, through approximately October 5, 2027, while staff draft permanent rules. The citywide pause covers land-use approvals, zoning actions and agreements tied to data center development; small server rooms dependent on an existing primary use are exempt.",
+          "url": "https://citeline.substack.com/p/oakland-extends-its-data-center-moratorium"
         },
         {
           "locality": "City of Richmond",
@@ -562,6 +562,15 @@
           "date": "2026-11-03",
           "description": "Voters approved a citywide data center ban with ~83% support on November 3, 2026 — one of five full bans passed nationally that day and the first voter-enacted citywide data center ban in California.",
           "url": "https://news.ballotpedia.org/2026/11/06/voters-favored-limiting-data-center-development-in-40-of-41-local-ballot-measures-on-nov-3/"
+        },
+        {
+          "locality": "San Joaquin County",
+          "countyFips": "06077",
+          "type": "moratorium",
+          "status": "active",
+          "date": "2026-10-06",
+          "description": "Supervisors approved a 45-day moratorium on October 6, 2026. A vote on a 10-month extension was postponed on November 10, 2026 because only three of the four required supervisors were present; it returns November 17. The extension would exempt accessory server rooms, telecom facilities, government emergency communications, hospitals, schools and public utility facilities.",
+          "url": "https://www.lodinews.com/news/article_7d01c3f6-1880-44e6-955a-6e7aa60270a1.html"
         }
       ]
     },
@@ -1266,12 +1275,12 @@
       "fips": "16",
       "name": "Idaho",
       "slug": "idaho",
-      "status": "no_action",
-      "summary": "No statewide data center legislation, but Kootenai County enacted a moratorium (now expired, replaced by permanent aquifer protections) and Ada County is developing data center zoning amendments. Governor Brad Little joined President Trump at the July 23, 2026 White House roundtable expanding the Ratepayer Protection Pledge.",
+      "status": "active_restrictions",
+      "summary": "No statewide data center legislation, but local restrictions have arrived: Boise City Council unanimously adopted an emergency six-month moratorium on November 10, 2026 covering data centers over 100,000 square feet or 20 MW. Kootenai County's earlier moratorium was replaced by permanent aquifer protections, and Ada County is developing data center zoning amendments. Governor Brad Little joined the July 23, 2026 White House roundtable expanding the Ratepayer Protection Pledge.",
       "bills": [],
-      "lastUpdated": "2026-07-27",
+      "lastUpdated": "2026-11-16",
       "tags": [
-        "no_action",
+        "active_restrictions",
         "local_restrictions"
       ],
       "localMoratoriums": [
@@ -1292,6 +1301,15 @@
           "date": "2025-06-01",
           "description": "Developing Data Center Zoning Ordinance Amendment to regulate data centers and protect neighboring property owners and the environment.",
           "url": "https://adacounty.id.gov/developmentservices/administration/data-center-zoning-ordinance-amendment/"
+        },
+        {
+          "locality": "City of Boise",
+          "countyFips": "16001",
+          "type": "moratorium",
+          "status": "active",
+          "date": "2026-11-10",
+          "description": "Boise City Council unanimously approved an emergency six-month moratorium, effective immediately, on data centers of 100,000+ square feet or 20+ MW. Mayor Lauren McLean proposed the pause and said no large applications were pending.",
+          "url": "https://idahocapitalsun.com/2026/11/10/boise-city-council-approves-6-month-moratorium-on-large-data-center-construction/"
         }
       ]
     },
@@ -1755,7 +1773,7 @@
       "status": "active_restrictions",
       "summary": "No statewide data center legislation, but Kansas local action accelerated sharply in July 2026. Lawrence city commissioners unanimously adopted a two-year moratorium on large-scale data centers on July 14, 2026 — doubling an originally proposed one-year pause — while staff study long-term code changes. Lyon County commissioners approved a six-month moratorium on July 23, 2026 covering data centers and battery energy storage (through January 22, 2027), alongside a separate solar moratorium expiring December 1, 2026. Emporia took the opposite tack on July 22, 2026, approving three ordinances creating a digital infrastructure district with zoning protections; a citizen petition to prohibit data centers outright was not acted on and could reach the November 2026 ballot. Sedgwick County and Harvey County retain earlier moratoriums and Miami County has considered a one-to-two-year pause. Franklin County adopted a moratorium on data center planning and construction on September 2, 2026, running until December 31, 2028. Marysville adopted a 12-month moratorium in mid-September 2026, defining data centers broadly (hyperscale, cloud, AI and crypto) while its planning commission reviews zoning amendments. Butler County commissioners unanimously delayed action on proposed data center siting, noise, lighting, water and decommissioning regulations on October 6, 2026, revisiting them October 27. Hutchinson is drafting data center rules with 60 dB daytime / 50 dB nighttime noise caps at the property line, with a planning commission hearing November 10 and council action expected December 1, 2026. On November 3, 2026 Kansas voters in three cities enacted outright bans: El Dorado approved a citizen initiative banning high-impact data centers and large battery storage with 71.5% (2,966-1,183), Ottawa banned data centers above 25 MW with ~72%, and Emporia — whose measure reached the ballot only by court order, with a validation suit still pending — approved a ban on high-impact facilities with ~60%, cutting against the city council's 2026 digital-infrastructure-district strategy. Combined with the active county and city moratoriums in Sedgwick, Harvey, Franklin, Lyon, Lawrence and Marysville, Kansas now has substantial enacted local restrictions despite no statewide legislation.",
       "bills": [],
-      "lastUpdated": "2026-11-09",
+      "lastUpdated": "2026-11-16",
       "tags": [
         "active_restrictions",
         "local_restrictions"
@@ -1877,6 +1895,15 @@
           "date": "2026-11-03",
           "description": "Voter-approved ban on data centers above 25 MW passed with ~72% of the vote on November 3, 2026.",
           "url": "https://news.ballotpedia.org/2026/11/06/voters-favored-limiting-data-center-development-in-40-of-41-local-ballot-measures-on-nov-3/"
+        },
+        {
+          "locality": "City of Topeka (citizen petition)",
+          "countyFips": "20177",
+          "type": "ban",
+          "status": "proposed",
+          "date": "2026-11-10",
+          "description": "Protect Kansas began circulating a three-part citizen petition on November 10, 2026 to ban data centers over 25 MW in Topeka, bar city water service to data centers outside city limits, and prohibit annexation for them. The group needs 6,000 verified signatures; the city and Shawnee County already have moratoriums in place.",
+          "url": "https://www.wibw.com/2026/11/10/protect-kansas-circulating-3-part-petition-ban-hyperscale-data-centers/"
         }
       ]
     },
@@ -2098,7 +2125,7 @@
       "name": "Maine",
       "slug": "maine",
       "status": "active_restrictions",
-      "summary": "On April 29, 2026, Maine's Legislature failed to override Governor Mills' veto of LD 307 — the House voted 72-65 and the Senate 20-11, both falling short of the two-thirds majority required. The decisive defeat ends the path for what would have been the first statewide data center moratorium in US history. Mills had vetoed LD 307 on April 24 because it lacked an exemption for the planned Jay data center at the former Androscoggin Mill site. She separately signed LD 713 (banning data centers from Maine's business development tax incentive programs) and on April 29, 2026 issued Executive Order 5 establishing the 15-member Maine Data Center Advisory Council, which is due to deliver recommendations by January 29, 2027. Local moratoria remain active in Bangor and other communities; Scarborough and Brunswick each enacted 180-day moratoria in early June 2026, and Warren voters approved one on July 8. The veto override defeat has prompted national reflection in moratorium-curious states. On August 27, 2026 Eastport's Planning Board unanimously recommended a permanent ban on data centers across all of the city's zoning districts, sending the question to the city council. In September 2026, Gorham sent a proposed permanent data center ban to its planning board, and Eastport held a public hearing on citizen-initiated ordinances targeting a proposed underwater AI data center in Western Passage. Old Town's council unanimously enacted a six-month moratorium on data centers in industrial zones on October 5, 2026, retroactive to September 8. Local restrictions hardened into permanent bans in early November 2026. On November 3, voters in four Maine towns approved restrictions: North Berwick banned data centers above 25,000 square feet (~78%), while Wiscasset (~66%), Peru (~76%) and Wells (~82%) each adopted 180-day or six-month moratoriums. On November 4, Scarborough's Town Council unanimously prohibited data centers in all zoning districts — converting its June moratorium into a permanent ban after its Sustainability Committee concluded the drawbacks outweigh the benefits — and Westbrook's City Council unanimously banned standalone data centers the same week, removing them from the Rock Row Contract Zone, the only zone that had permitted them. With multiple enacted municipal bans now in force, Maine has moved from discussion to active local restrictions despite the failed statewide moratorium.",
+      "summary": "On April 29, 2026, Maine's Legislature failed to override Governor Mills' veto of LD 307 — the House voted 72-65 and the Senate 20-11, both falling short of the two-thirds majority required. The decisive defeat ends the path for what would have been the first statewide data center moratorium in US history. Mills had vetoed LD 307 on April 24 because it lacked an exemption for the planned Jay data center at the former Androscoggin Mill site. She separately signed LD 713 (banning data centers from Maine's business development tax incentive programs) and on April 29, 2026 issued Executive Order 5 establishing the 15-member Maine Data Center Advisory Council, which is due to deliver recommendations by January 29, 2027. Local moratoria remain active in Bangor and other communities; Scarborough and Brunswick each enacted 180-day moratoria in early June 2026, and Warren voters approved one on July 8. The veto override defeat has prompted national reflection in moratorium-curious states. On August 27, 2026 Eastport's Planning Board unanimously recommended a permanent ban on data centers across all of the city's zoning districts, sending the question to the city council. In September 2026, Gorham sent a proposed permanent data center ban to its planning board, and Eastport held a public hearing on citizen-initiated ordinances targeting a proposed underwater AI data center in Western Passage. Old Town's council unanimously enacted a six-month moratorium on data centers in industrial zones on October 5, 2026, retroactive to September 8. Local restrictions hardened into permanent bans in early November 2026. On November 3, voters in four Maine towns approved restrictions: North Berwick banned data centers above 25,000 square feet (~78%), while Wiscasset (~66%), Peru (~76%) and Wells (~82%) each adopted 180-day or six-month moratoriums. On November 4, Scarborough's Town Council unanimously prohibited data centers in all zoning districts — converting its June moratorium into a permanent ban after its Sustainability Committee concluded the drawbacks outweigh the benefits — and Westbrook's City Council unanimously banned standalone data centers the same week, removing them from the Rock Row Contract Zone, the only zone that had permitted them. With multiple enacted municipal bans now in force, Maine has moved from discussion to active local restrictions despite the failed statewide moratorium. In November 2026, Sen. Nicole Grohoski resubmitted a statewide moratorium bill — again targeting data centers above 20 MW through November 2027 — for the legislative session beginning January 2027.",
       "bills": [
         {
           "id": "LD 307",
@@ -2111,9 +2138,15 @@
           "title": "Exclusion of Data Centers from Business Development Tax Incentives",
           "status": "Signed by Governor Mills — April 24, 2026",
           "url": "https://legislature.maine.gov/billtracker/#Item/132/LD/713"
+        },
+        {
+          "id": "Statewide moratorium (2027 resubmission)",
+          "title": "Resubmitted statewide moratorium on data centers above 20 MW until November 2027",
+          "status": "Sen. Nicole Grohoski resubmitted the statewide moratorium bill (vetoed as LD 307 in April 2026) for action when the legislature returns in January 2027 — reported November 15, 2026",
+          "url": "https://mainenewsroom.substack.com/p/maine-democrats-preparing-a-second"
         }
       ],
-      "lastUpdated": "2026-11-09",
+      "lastUpdated": "2026-11-16",
       "tags": [
         "active_restrictions",
         "local_restrictions"
@@ -2888,7 +2921,7 @@
           "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF4298&ssn=0&y=2026"
         }
       ],
-      "lastUpdated": "2026-11-09",
+      "lastUpdated": "2026-11-16",
       "tags": [
         "active_restrictions",
         "local_restrictions"
@@ -2909,8 +2942,8 @@
           "type": "moratorium",
           "status": "active",
           "date": "2026-05-21",
-          "description": "City Council voted 8-5 on May 21, 2026 to enact a six-month interim moratorium on data centers larger than 350,000 sq ft (downtown core exempt); the council gave final approval 8-5 on June 25, 2026. Runs through late November 2026. Did not require the mayor's signature.",
-          "url": "https://www.datacenterdynamics.com/en/news/minneapolis-city-council-approves-six-month-moratorium-for-data-centers-larger-than-350000-sq-ft/"
+          "description": "City Council voted 8-5 on May 21, 2026 to enact a six-month interim moratorium on data centers larger than 350,000 sq ft (downtown core exempt); the council gave final approval 8-5 on June 25, 2026. Runs through late November 2026. Did not require the mayor's signature. With the six-month moratorium expiring November 21, 2026, the City Council took up permanent zoning regulations on November 12, 2026 that would restrict new data centers to downtown and the North Loop, inside existing buildings, capped at 150,000 square feet and with computers at least 20 feet from exterior walls.",
+          "url": "https://www.fox9.com/news/minneapolis-set-pass-sweeping-data-center-regulations"
         },
         {
           "locality": "City of Inver Grove Heights",
@@ -3247,7 +3280,7 @@
       "status": "active_restrictions",
       "summary": "Nevada, particularly the Reno-Sparks area, is a major data center market with state tax abatements for qualifying facilities. On May 14, 2026 the Reno City Council voted 6-1 for a temporary moratorium on new data center construction permits (through December 31, 2026 or until new rules are adopted) — the first Nevada local government to do so — with four pipeline projects exempted. On June 1, 2026 the Council voted 6-1 to extend the moratorium through August 31, 2027 (or until new regulations are adopted). Not all Nevada cities followed: on July 22, 2026 the Henderson City Council rejected a proposed 180-day moratorium in favor of case-by-case development agreements. Separately, Boulder City is seeking a construction stay and Interior Board of Land Appeals relief after learning the BLM authorized a data center by amending an existing 2023 solar permit rather than opening a new public review. Nevada's first countywide ban followed on August 19, 2026, when Nye County commissioners voted 5-0 to prohibit data centers in the Pahrump Valley and the Basin 162 groundwater area after a meeting that drew hundreds of attendees and more than two hours of public comment. A companion measure (No. 2026-14) establishes land-use regulations and special use permitting for data centers elsewhere in the county. On November 3, 2026, Boulder City voters rejected Question 1 — which would have added data centers as an approved use in the Eldorado Valley Transfer Area — with ~71% opposed, keeping data centers excluded from the city's land-use plan for the area.",
       "bills": [],
-      "lastUpdated": "2026-11-09",
+      "lastUpdated": "2026-11-16",
       "tags": [
         "active_restrictions",
         "local_restrictions"
@@ -3259,8 +3292,8 @@
           "type": "moratorium",
           "status": "active",
           "date": "2026-05-14",
-          "description": "City Council voted 6-1 on May 14, 2026 for a temporary moratorium on new data center construction permits — the first Nevada local government to enact one — and on June 1, 2026 voted 6-1 to extend it through August 31, 2027 (or until new regulations are adopted). Four pipeline projects are exempt.",
-          "url": "https://nevadacurrent.com/2026/06/03/reno-city-council-extends-data-center-moratorium-promises-effort-is-not-political/"
+          "description": "City Council voted 6-1 on May 14, 2026 for a temporary moratorium on new data center construction permits — the first Nevada local government to enact one — and on June 1, 2026 voted 6-1 to extend it through August 31, 2027 (or until new regulations are adopted). Four pipeline projects are exempt. City Council formally adopted the final moratorium on new data center approvals in the week of November 9, 2026 and began drafting permanent regulations, rules and ordinances.",
+          "url": "https://mynews4.com/news/local/no-new-data-centers-in-reno-as-city-council-adopts-final-moratorium-starts-drafting-new-regulations-rules-ordinances"
         },
         {
           "locality": "City of Reno",
@@ -3554,7 +3587,7 @@
         {
           "id": "S10642 / A11560",
           "title": "Responsible Data Center Development Act — 1-year moratorium on 20 MW+ data centers, separate rate classes, impact studies",
-          "status": "Passed both chambers June 4, 2026 — still awaiting delivery to Gov. Hochul; 60 legislators signed an Aug 24, 2026 letter urging her to sign",
+          "status": "Passed both chambers June 4, 2026 — still awaiting delivery to Gov. Hochul; Sen. Kristen Gonzalez renewed the push for a signature the week of November 10, 2026. The bill's 20 MW threshold is stricter than the 50 MW floor in Executive Order 62.",
           "url": "https://www.governor.ny.gov/news/first-statewide-moratorium-new-hyperscale-data-centers-launched-governor-kathy-hochul"
         },
         {
@@ -3570,7 +3603,7 @@
           "url": "https://www.governor.ny.gov/executive-order/no-62-establishing-temporary-moratorium-data-centers-new-york-while-state-develops"
         }
       ],
-      "lastUpdated": "2026-11-09",
+      "lastUpdated": "2026-11-16",
       "tags": [
         "active_restrictions",
         "local_restrictions",
@@ -3653,10 +3686,10 @@
           "locality": "Town of Potsdam",
           "countyFips": "36089",
           "type": "moratorium",
-          "status": "proposed",
-          "date": "2026-09-18",
-          "description": "Proposed Local Law 2026-5 (introduced September 18, 2026) would impose a 12-month moratorium on large-scale data centers (at least 20 MW of electrical demand or 50,000 sq ft; cryptocurrency facilities at 5 MW or more) outside the villages of Potsdam and Norwood; public hearing scheduled November 5.",
-          "url": "https://writing.strisker.com/data-centers-daily-notes-september-24-2026/"
+          "status": "active",
+          "date": "2026-11-05",
+          "description": "Town Board adopted Local Law 2026-6 on November 5, 2026 — a 12-month moratorium suspending applications, permitting and construction of data centers of 20+ MW or 50,000+ square feet and crypto mining of 5+ MW in unincorporated areas. Ordinary server rooms serving schools, hospitals, banks and businesses are exempt.",
+          "url": "https://northcountrynow.com/stories/potsdam-pauses-large-scale-data-center-developments,400171"
         },
         {
           "locality": "Town of Hamburg",
@@ -3902,9 +3935,27 @@
           "date": "2026-11-02",
           "description": "Town commissioners unanimously approved a 12-month moratorium on new data center applications on November 2, 2026, citing the need to assess environmental and energy impacts while drafting future regulations.",
           "url": "https://writing.strisker.com/data-centers-weekly-briefing-november-2-november-5-2026/"
+        },
+        {
+          "locality": "Vance County",
+          "countyFips": "37181",
+          "type": "moratorium",
+          "status": "active",
+          "date": "2026-11-13",
+          "description": "County commissioners voted at a November 13, 2026 special meeting to extend the county's data center moratorium by 30 days while permanent rules are completed.",
+          "url": "https://wizs.com/vance-commissioners-vote-to-extend-data-center-moratorium/"
+        },
+        {
+          "locality": "City of Lumberton",
+          "countyFips": "37155",
+          "type": "zoning_restriction",
+          "status": "enacted",
+          "date": "2026-11-09",
+          "description": "City Council approved data center regulations on November 9, 2026 over resident requests for a delay. Data centers are limited to the Southeast Crossroads Industrial Park near I-74 and I-95 (about 100 acres remain, enough for one roughly 20 MW facility); developers must disclose water and power use and use water-efficient cooling, with noise generally limited to 65 dB at residential property lines.",
+          "url": "https://wpde.com/news/local/lumberton-city-council-approves-data-center-regulations-despite-opposition"
         }
       ],
-      "lastUpdated": "2026-11-09",
+      "lastUpdated": "2026-11-16",
       "tags": [
         "active_restrictions",
         "local_restrictions"
@@ -4323,9 +4374,18 @@
           "date": "2026-11-03",
           "description": "Voters overturned four rezonings (covering roughly 550 acres, including SR 730 and McGuinn Road parcels) that would have allowed data center construction, each referendum failing with ~80% opposed, on November 3, 2026.",
           "url": "https://news.ballotpedia.org/2026/11/06/voters-favored-limiting-data-center-development-in-40-of-41-local-ballot-measures-on-nov-3/"
+        },
+        {
+          "locality": "St. Clair Township (Butler County)",
+          "countyFips": "39017",
+          "type": "ban",
+          "status": "proposed",
+          "date": "2026-11-10",
+          "description": "The Butler County Planning Commission and the township zoning commission recommended a zoning amendment barring data centers as a primary land use in the week of November 9, 2026 — a move that could block AWS's proposed 18-building, $5 billion campus on roughly 600 acres across Madison and St. Clair townships. The township's board of trustees has the final say.",
+          "url": "https://www.journal-news.com/local/proposed-amazon-data-center-could-face-another-hurdle-as-township-moves-to-ban-the-developments/article_bb83bba2-9a91-563b-bb44-220dc9de2ad3.html"
         }
       ],
-      "lastUpdated": "2026-11-09",
+      "lastUpdated": "2026-11-16",
       "tags": [
         "active_restrictions",
         "local_restrictions"
@@ -4579,9 +4639,15 @@
           "title": "Public utility status prohibition — prevents data centers from obtaining public utility status, which some firms seek to override local zoning and use eminent domain (Rep. Chris Pielli, D-Chester)",
           "status": "Approved unanimously by the House Consumer Protection, Technology & Utilities Committee — early October 2026",
           "url": "https://www.altoonamirror.com/news/local-news/2026/10/legislative-committees-advance-data-center-bills"
+        },
+        {
+          "id": "HB 2888",
+          "title": "Hyperscale data center accountability — electricity procurement, usage disclosure, and community benefit requirements",
+          "status": "Introduced November 4, 2026 — in House Energy Committee; would require hyperscale operators to secure enough added electricity for full demand, disclose annual power and water use, and submit community-benefit plans with at least $250M in local investment, 200 prevailing-wage construction jobs and 50 permanent jobs. Session ends November 30.",
+          "url": "https://www.palegis.us/legislation/bills/2025/hb2888"
         }
       ],
-      "lastUpdated": "2026-11-02",
+      "lastUpdated": "2026-11-16",
       "tags": [
         "active_restrictions",
         "local_restrictions",
@@ -4765,7 +4831,7 @@
           "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=5286&session=126&summary=B"
         }
       ],
-      "lastUpdated": "2026-11-09",
+      "lastUpdated": "2026-11-16",
       "tags": [
         "legislation_advancing",
         "local_restrictions"
@@ -4869,6 +4935,24 @@
           "date": "2026-11-02",
           "description": "City Council gave second and final approval on November 2, 2026 to a 150-day moratorium on data center development within city limits, running through late March 2027, while council and staff assess utility, environmental and land-use impacts and consider new zoning standards. Newberry County separately has a 12-month moratorium.",
           "url": "https://www.newberryobserver.com/news/81907/city-council-establishes-moratorium-on-data-centers"
+        },
+        {
+          "locality": "Abbeville County",
+          "countyFips": "45001",
+          "type": "moratorium",
+          "status": "active",
+          "date": "2026-11-09",
+          "description": "County Council passed third and final reading of a 12-month data center moratorium at its Monday, November 9, 2026 meeting without discussion. Chairman Bryan McClain said the goal is to get ahead of the issue and steer any future projects to industrial parks, citing power and water concerns.",
+          "url": "https://www.indexjournal.com/news/abbeville-county-gives-final-approval-to-data-center-moratorium/article_9b89563d-25ea-423e-9526-cd763215a8ff.html"
+        },
+        {
+          "locality": "Beaufort County",
+          "countyFips": "45013",
+          "type": "moratorium",
+          "status": "proposed",
+          "date": "2026-11-09",
+          "description": "County Council voted 7-3 on November 9, 2026 to advance a moratorium on data center applications, permits and approvals while the county studies impacts; council member Logan Cunningham moved to extend the proposed pause from 12 to 24 months. Two more readings are required, and five new members join the 11-member council in January.",
+          "url": "https://www.postandcourier.com/beaufort-county/news/beaufort-county-suspends-data-centers-24-months/article_7422f150-895f-47b8-b461-e8870236ccec.html"
         }
       ]
     },
@@ -4893,9 +4977,20 @@
           "url": "https://sdlegislature.gov/Session/Bill/25293"
         }
       ],
-      "lastUpdated": "2026-08-24",
+      "lastUpdated": "2026-11-16",
       "tags": [
         "favorable"
+      ],
+      "localMoratoriums": [
+        {
+          "locality": "City of Rapid City",
+          "countyFips": "46103",
+          "type": "moratorium",
+          "status": "proposed",
+          "date": "2026-11-12",
+          "description": "Mayor Jason Salamun proposed either a six-month data center permit pause or a stronger interim ordinance on November 12, 2026, after more than 900 public comments citing water, power, noise and sewer capacity. The Planning Commission weighs both options November 25; permanent regulations are now due January 21, 2027.",
+          "url": "https://www.kotatv.com/2026/11/12/salamun-propose-six-month-moratorium-data-centers-rapid-city/"
+        }
       ]
     },
     {
@@ -4906,7 +5001,7 @@
       "status": "active_restrictions",
       "summary": "No statewide moratorium legislation, but local pauses are spreading. Washington County enacted a ~15-month moratorium on data centers and crypto mines in March 2026, Johnson City adopted a one-year moratorium in the heavy industrial district and extended it to December 3, 2026, McMinnville adopted an 18-month moratorium on June 3, 2026 covering data centers, Bitcoin mining, and microchip manufacturing, and Hamilton County adopted a one-year moratorium on July 17, 2026 for rural and unincorporated areas. Counties are also tightening zoning rather than pausing outright: Coffee County voted 16-0 on July 14, 2026 to confine data centers to its M-2 Special Impact Industrial District. Crossville is weighing a two-year moratorium and Nashville residents have pressed the Metro Council for slower data center growth. Smithville enacted an 18-month moratorium on data centers and cryptocurrency mining in early August 2026, blocking permits even though no project has been proposed there. Gallatin advanced a 12-month moratorium in September 2026, with a formal vote set for mid-September. In Memphis, the City Council voted 7-5 on October 6, 2026 to postpone the final vote on the amended moratorium ordinance — a 12-month pause on large-scale data centers, with a pending amendment to extend it to 18 months — to October 20, after protests disrupted the meeting amid organized opposition to xAI's water and air impacts in South Memphis. Morristown's council is advancing zoning rules confining data centers to heavy industrial districts with 500-foot setbacks. Mid-October 2026 brought a cluster of Memphis-area actions: Millington’s Board of Mayor and Aldermen approved Resolution 44-2026 on October 12, a six-month moratorium on applications for non-grid power generation and industrial-scale computing (effective immediately, expiring April 12, 2027); a Shelby County moratorium for unincorporated areas passed first reading 5-4 the same day; and on October 20 Memphis's council rejected an 18-month moratorium on a 6-6 tie but passed a 135-day pause on data center construction and applications while siting rules are written. Rutherford County’s Regional Planning Commission unanimously recommended a 12-month moratorium on October 12, and Rogersville passed a first-reading ordinance 4-2 confining data centers to its industrial district. With Hamilton County’s and Smithville’s moratoriums and now Millington’s in force, local restrictions are active in the state. Montgomery County commissioners approved strict data center limits 17-4 on October 19, 2026, raising residential setbacks to 500 feet, capping site sizes and noise, and requiring applicants to prove water and power capacity.",
       "bills": [],
-      "lastUpdated": "2026-10-26",
+      "lastUpdated": "2026-11-16",
       "tags": [
         "active_restrictions",
         "local_restrictions"
@@ -5024,10 +5119,10 @@
           "locality": "Town of Rogersville",
           "countyFips": "47073",
           "type": "zoning_restriction",
-          "status": "proposed",
-          "date": "2026-10-13",
-          "description": "The Board passed on first reading, 4-2, an ordinance that would allow data centers only in the industrial district, where they are currently unrestricted; final action is expected in November 2026.",
-          "url": "https://writing.strisker.com/data-centers-weekly-briefing-october-12-october-15-2026/"
+          "status": "enacted",
+          "date": "2026-11-10",
+          "description": "The Board of Mayor and Aldermen passed an ordinance on second reading 4-2 on November 10, 2026, placing extensive restrictions on high-density data centers and crypto mining and confining them to the industrial district — short of a ban, but making siting very difficult. Alderman Todd Biggs and Vice Mayor Brady Forgety voted no.",
+          "url": "https://www.therogersvillereview.com/news/article_606e6982-4b3c-4b96-b72f-0fe7bda64b24.html"
         },
         {
           "locality": "Montgomery County",
@@ -5048,7 +5143,7 @@
       "status": "active_restrictions",
       "summary": "Texas escalated to a full statewide permitting freeze. On September 21, 2026 Governor Abbott directed the Texas Commission on Environmental Quality to halt issuance of all permits for data center projects statewide until ERCOT completes its grid audit (expected mid-December 2026), expanding the pause beyond grid interconnection to environmental permitting; the directive states no state agency shall proceed with regulatory approvals related to data center development until the ERCOT and Texas Water Development Board audits are complete, and it applies even to fully 'islanded' facilities relying on behind-the-meter generation. TCEQ must report compliance to the Governor's office by October 19, 2026. Texas now has an effective statewide pause on new data center grid connections. On August 3, 2026 Governor Greg Abbott directed the Public Utility Commission of Texas and ERCOT to conduct a comprehensive verification and audit of every data center advancing through ERCOT's interconnection queue, and ERCOT halted its 'batch zero' large-load transmission planning study (which reviews requests of 75 MW or more) until the review concludes. State officials say roughly 250-300 projects representing about 200 GW of requested demand — more than twice ERCOT's all-time peak — are covered, and that the audit will take several months; developers must disclose state financial assistance, power and water use projections, generation sources, ownership, and community impact mitigation. Projects outside ERCOT or relying purely on behind-the-meter generation may fall outside the directive. Local action accelerated in parallel. On June 16, 2026 the San Marcos City Council voted 4-3 to make data centers ineligible in every zoning district — the first outright municipal ban in Texas — a move State Sen. Paul Bettencourt says exceeds the city's authority under Texas preemption law. Fort Worth's City Council voted unanimously on August 11, 2026 to begin a 90-day moratorium and a three-part regulatory plan including an 11-member Data Center and Infrastructure Commission, with findings due November 3 and a final vote set for February 16, 2027. Keller voted unanimously on August 19 to sue neighboring Westlake over a 1.1 million-square-foot facility sited 506 feet from Keller homes and to start its own 90-day moratorium. El Paso County commissioners approved a resolution on August 18 asking the state for a development pause and expanded county authority, and Austin scheduled a council work session for August 25 on siting, water, noise and lighting rules. Hill County's May 2026 county moratorium was rescinded in June after a developer sued for more than $100 million, and Tom Green County abandoned its own effort in response — a reminder that county-level pauses remain legally fragile in Texas. In Lubbock, the city accepted a citizen petition on August 26 for an 18-month moratorium on high-water, high-energy data centers, with a September 8 public hearing and a 30-day window for the council to adopt or reject it. Austin held a council work session August 25 on siting, water, noise and lighting rules. Lubbock's council passed a nonbinding resolution in September 2026 pledging to hold off on large-scale data centers pending new rules, with a petition-led 18-month moratorium vote set for late September. On September 14, 2026 Governor Abbott directed the Texas Water Development Board to penalize data centers and other large water users that failed to file mandatory water-use surveys — only about 28% of data centers responded over three years — with consequences including permit ineligibility, referral to prosecutors and possible bars on utility connections. In October the statewide freeze showed enforcement gaps: TCEQ issued an air permit on October 13, 2026 to Sitespan LLC for a data center project between San Antonio and Seguin despite the Governor's pause, then suspended it after public scrutiny and said it is shutting down its automatic filing system to review data center applications manually. Separately, Arlington staff proposed zoning options that would confine stand-alone data centers to industrial districts with specific use permits, a 300-foot residential setback and a ban on evaporative cooling. The November 3, 2026 election added a political dimension to the statewide freeze: Governor-elect Gina Hinojosa, who won the governorship, has pledged to keep data center approvals paused until the Legislature passes ratepayer and water protections when it convenes in January 2027, meaning Abbott's agency-level permitting pause is likely to persist or expand through the transition.",
       "bills": [],
-      "lastUpdated": "2026-11-09",
+      "lastUpdated": "2026-11-16",
       "tags": [
         "active_restrictions",
         "local_restrictions",
@@ -5106,8 +5201,8 @@
           "type": "moratorium",
           "status": "proposed",
           "date": "2026-08-11",
-          "description": "City Council voted unanimously to take the first step toward a 90-day moratorium on data center construction, alongside a three-part regulatory plan creating an 11-member Data Center and Infrastructure Commission. Commission findings due November 3, 2026; final council vote scheduled February 16, 2027.",
-          "url": "https://fortworthreport.org/2026/08/12/data-center-moratorium-takes-first-steps-after-fort-worth-city-councils-unanimous-vote/"
+          "description": "City Council voted unanimously to take the first step toward a 90-day moratorium on data center construction, alongside a three-part regulatory plan creating an 11-member Data Center and Infrastructure Commission. Commission findings due November 3, 2026; final council vote scheduled February 16, 2027. The city held the first of two required public hearings on a proposed 90-day moratorium in November 2026; a city commission presented 19 recommendations including closed-loop cooling, residential zoning protections and a low-frequency noise pilot study. The second hearing is tentatively January 12, 2027, with a possible vote in February.",
+          "url": "https://www.cbsnews.com/texas/news/fort-worth-data-centers-90-day-moratorium-residents-concerns-november-2026/"
         },
         {
           "locality": "City of Keller",
@@ -5164,7 +5259,7 @@
       "status": "favorable",
       "summary": "Utah offers tax incentives for data center development and has seen significant growth in the Salt Lake City area, but local pushback has begun: on May 26, 2026 Iron County approved a 180-day moratorium on new data center and related power-plant applications (the Pronghorn project is exempt, the Red Butte project paused).",
       "bills": [],
-      "lastUpdated": "2026-05-29",
+      "lastUpdated": "2026-11-16",
       "tags": [
         "favorable",
         "local_restrictions"
@@ -5187,6 +5282,15 @@
           "date": "2026-03-10",
           "description": "City Council unanimously voted to deny a rezoning application for a 66,000 sq ft data center, citing need to complete economic master plan first.",
           "url": "https://www.datacenterdynamics.com/en/news/city-council-of-provo-utah-votes-against-data-center-rezoning-proposal/"
+        },
+        {
+          "locality": "Grand County",
+          "countyFips": "49019",
+          "type": "moratorium",
+          "status": "active",
+          "date": "2026-11-04",
+          "description": "Commissioners voted unanimously on November 4, 2026 to pause data center applications until January 3, 2027 and to spend up to $5,000 with Sunrise Engineering studying two options: a countywide ban, or allowing smaller facilities under conditions, amid water and power concerns.",
+          "url": "https://hoodline.com/2026/11/grand-county-approves-up-to-5k-to-weigh-data-center-ban-as-water-power-fears-mount/"
         }
       ]
     },
@@ -5234,7 +5338,7 @@
       "name": "Virginia",
       "slug": "virginia",
       "status": "active_restrictions",
-      "summary": "Virginia's HB 1515 moratorium was carried over to the 2027 session (effectively dead for 2026), and HB 2084 directing the SCC to review data center rate classifications was enacted. The months-long budget standoff over the roughly $1.6 billion data center sales tax exemption ended in late June: the General Assembly passed a ~$205 billion biennial budget on June 22, 2026 (Senate 23-16, House 71-22) that retained the exemption but added a first-of-its-kind energy consumption tax on data centers of $0.011 per kWh consumed monthly, capped at $600 million per year to the general fund. Governor Spanberger proposed budget amendments — including new water-conservation requirements for future data centers — which the legislature approved on June 29, and she signed the budget on June 30, 2026, ending the impasse before the July 1 fiscal deadline. Virginia remains the world's largest data center market. Local activity continued into late July: on July 21, 2026 Loudoun County asked the State Corporation Commission to stay its approval of a Dominion Energy transmission line while settlement talks with Dominion and the school system proceed, and on July 22 the Pittsylvania County Board approved a resolution supporting STACK Infrastructure's $100 billion Berry Hill megasite campus — roughly 2,990 acres to be built out over 15 to 30 years. In a July 31, 2026 order made public in early August, the State Corporation Commission ruled that large-load data centers must pay for transmission facilities built solely to serve them — costs previously spread across all customers through the Rider T-1 line item — resolving a dispute over roughly $1.5 billion in Dominion Energy transmission spending and cutting the average residential monthly increase from about $2.90 to $0.94. Dominion has 90 days to file a new cost-assignment proposal. Local restriction also hardened: Chesapeake's City Council unanimously approved a zoning ordinance on August 19, 2026 limiting data centers to conditional uses in industrial zones, banning groundwater use, closing by-right development loopholes and removing the Fentress Overlay exception, with an eight-month application pause still in effect and nearly 40 residents testifying. Loudoun County supervisors voted 6-1 in July to draft a temporary moratorium, with a vote set for September 15, while Amazon filed a by-right site plan for four buildings on the former GWU campus to bypass planning commission review. In Franklin County, the Project Flash campus was cancelled in mid-August after developer negotiations failed amid opposition from more than 40 speakers. Henry County adopted a strict Data Center District ordinance on August 25, 2026, requiring rezoning plus a special use permit, 1,000-foot setbacks from non-industrial properties, a 50 dBA noise limit, closed-loop cooling only, and mandatory water-use studies. In September 2026, Christiansburg's Town Council voted 6-0 to require conditional use permits for all data centers, ending by-right status in industrial zones. Prince William County's Planning Commission voted on September 10, 2026 to recommend ending by-right data center development — requiring special use permits with public hearings and shrinking the data center overlay district — ahead of a September 22 Board of Supervisors hearing, and Loudoun supervisors are preparing amendments to pause new applications and eliminate by-right permitting, with debate expected October 6. On September 22, 2026 the Prince William County Board of Supervisors voted 8-0 to end by-right data center development countywide — facilities outside designated opportunity zones now need Special Use Permits, and the overlay district shrinks from about 9,700 acres to roughly 3,641 — a landmark shift in one of the state's largest data center markets. Chesterfield County deferred for a second time (to November 18) a vote on using data center tax revenue to cut the county's car tax. On September 18, 2026 Governor Spanberger signed Executive Order 22 establishing a Data Center Accountability Framework, directing state agencies to develop evaluation tools and designating the Eastern Virginia Groundwater Management Area (including Suffolk) as a cooling water scarcity area. Suffolk's Planning Commission voted 8-0 in mid-September to recommend prohibiting data centers as a primary use in all zoning districts, with a City Council vote set for October 21. In October 2026 Sen. Russet Perry (D-Loudoun), joined by Sen. Danica Roem, prefiled SB 843 for the 2027 session: a three-year statewide moratorium that would bar localities, DEQ and the State Corporation Commission from approving data center building permits — and distribution lines or on-site power serving only data centers — from July 1, 2027 until July 2030, to give lawmakers time to write rules for the industry. Gov. Spanberger has not backed a moratorium, pointing instead to her Data Center Accountability Framework (EO 22); more moratorium bills are expected before the January session. Loudoun County supervisors deferred to November 17, 2026 a vote on a 12-month pause on data center and substation applications (retroactive to September 15 and covering 33 pending applications), after the county attorney advised a full moratorium would not be legal.",
+      "summary": "Virginia's HB 1515 moratorium was carried over to the 2027 session (effectively dead for 2026), and HB 2084 directing the SCC to review data center rate classifications was enacted. The months-long budget standoff over the roughly $1.6 billion data center sales tax exemption ended in late June: the General Assembly passed a ~$205 billion biennial budget on June 22, 2026 (Senate 23-16, House 71-22) that retained the exemption but added a first-of-its-kind energy consumption tax on data centers of $0.011 per kWh consumed monthly, capped at $600 million per year to the general fund. Governor Spanberger proposed budget amendments — including new water-conservation requirements for future data centers — which the legislature approved on June 29, and she signed the budget on June 30, 2026, ending the impasse before the July 1 fiscal deadline. Virginia remains the world's largest data center market. Local activity continued into late July: on July 21, 2026 Loudoun County asked the State Corporation Commission to stay its approval of a Dominion Energy transmission line while settlement talks with Dominion and the school system proceed, and on July 22 the Pittsylvania County Board approved a resolution supporting STACK Infrastructure's $100 billion Berry Hill megasite campus — roughly 2,990 acres to be built out over 15 to 30 years. In a July 31, 2026 order made public in early August, the State Corporation Commission ruled that large-load data centers must pay for transmission facilities built solely to serve them — costs previously spread across all customers through the Rider T-1 line item — resolving a dispute over roughly $1.5 billion in Dominion Energy transmission spending and cutting the average residential monthly increase from about $2.90 to $0.94. Dominion has 90 days to file a new cost-assignment proposal. Local restriction also hardened: Chesapeake's City Council unanimously approved a zoning ordinance on August 19, 2026 limiting data centers to conditional uses in industrial zones, banning groundwater use, closing by-right development loopholes and removing the Fentress Overlay exception, with an eight-month application pause still in effect and nearly 40 residents testifying. Loudoun County supervisors voted 6-1 in July to draft a temporary moratorium, with a vote set for September 15, while Amazon filed a by-right site plan for four buildings on the former GWU campus to bypass planning commission review. In Franklin County, the Project Flash campus was cancelled in mid-August after developer negotiations failed amid opposition from more than 40 speakers. Henry County adopted a strict Data Center District ordinance on August 25, 2026, requiring rezoning plus a special use permit, 1,000-foot setbacks from non-industrial properties, a 50 dBA noise limit, closed-loop cooling only, and mandatory water-use studies. In September 2026, Christiansburg's Town Council voted 6-0 to require conditional use permits for all data centers, ending by-right status in industrial zones. Prince William County's Planning Commission voted on September 10, 2026 to recommend ending by-right data center development — requiring special use permits with public hearings and shrinking the data center overlay district — ahead of a September 22 Board of Supervisors hearing, and Loudoun supervisors are preparing amendments to pause new applications and eliminate by-right permitting, with debate expected October 6. On September 22, 2026 the Prince William County Board of Supervisors voted 8-0 to end by-right data center development countywide — facilities outside designated opportunity zones now need Special Use Permits, and the overlay district shrinks from about 9,700 acres to roughly 3,641 — a landmark shift in one of the state's largest data center markets. Chesterfield County deferred for a second time (to November 18) a vote on using data center tax revenue to cut the county's car tax. On September 18, 2026 Governor Spanberger signed Executive Order 22 establishing a Data Center Accountability Framework, directing state agencies to develop evaluation tools and designating the Eastern Virginia Groundwater Management Area (including Suffolk) as a cooling water scarcity area. Suffolk's Planning Commission voted 8-0 in mid-September to recommend prohibiting data centers as a primary use in all zoning districts, with a City Council vote set for October 21. In October 2026 Sen. Russet Perry (D-Loudoun), joined by Sen. Danica Roem, prefiled SB 843 for the 2027 session: a three-year statewide moratorium that would bar localities, DEQ and the State Corporation Commission from approving data center building permits — and distribution lines or on-site power serving only data centers — from July 1, 2027 until July 2030, to give lawmakers time to write rules for the industry. Gov. Spanberger has not backed a moratorium, pointing instead to her Data Center Accountability Framework (EO 22); more moratorium bills are expected before the January session. Loudoun County supervisors deferred to November 17, 2026 a vote on a 12-month pause on data center and substation applications (retroactive to September 15 and covering 33 pending applications), after the county attorney advised a full moratorium would not be legal. On November 13, 2026, Gov. Spanberger outlined a 2027 legislative agenda that includes banning nondisclosure agreements that prevent local officials — staff, supervisors, planning commissioners and zoning board members — from discussing data center projects, building on her September executive order.",
       "bills": [
         {
           "id": "HB 1515",
@@ -5356,7 +5460,7 @@
           "url": "https://www.whro.org/local-government/2026-09-16/suffolk-is-one-step-closer-to-temporarily-banning-data-centers"
         }
       ],
-      "lastUpdated": "2026-10-26",
+      "lastUpdated": "2026-11-16",
       "tags": [
         "active_restrictions",
         "local_restrictions"
