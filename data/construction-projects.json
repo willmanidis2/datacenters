@@ -3426,8 +3426,50 @@
           "description": "Reported: AWS proceeding with the three-building, ~300 MW Attalia campus at Wallula Gap Business Park; SEPA environmental review underway"
         }
       ]
+    },
+    {
+      "name": "Google Cheyenne (Project Tembo)",
+      "owner": "Google",
+      "users": [
+        "Google"
+      ],
+      "powerMW": 2200,
+      "capitalCostB": 17,
+      "lat": 41.03,
+      "lng": -104.82,
+      "state": "Wyoming",
+      "stateId": "WY",
+      "status": "planned",
+      "address": "Switchgrass Industrial Park, west of US 85 near Terry Ranch Rd, ~8 miles south of Cheyenne, Laramie County, WY 82007",
+      "project": "Project Tembo (formerly Crusoe's Project Jade)",
+      "h100Equivalents": 0,
+      "notes": "Announced November 5, 2026: Google's first Wyoming data center, a $17 billion, 716-acre campus with four data halls in the Switchgrass Industrial Park, taking over the former Crusoe Project Jade site via subsidiary Jupiter Star Holdings. Google has not disclosed capacity; county applicant filings sized the campus at up to ~2.2 GW (earlier Project Jade reporting cited up to 2.7 GW), with a first phase around 200 MW per Baxtel. Power: AEP will build and own a 702 MW Bloom Energy solid-oxide fuel cell plant with carbon capture under a 20-year PPA (CO2 stored at Tallgrass's Eastern Wyoming Sequestration Hub), plus gas generation from Tallgrass and Black Hills Energy; the adjacent Tallgrass Cheyenne Power Hub sits at 41.0223, -104.8198 (GEM). Air-cooled design to limit water use; full build-out targeted for 2031. Coordinates anchored on the campus area adjacent to the Cheyenne Power Hub; exact building footprints not yet published.",
+      "sources": [
+        "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/",
+        "https://baxtel.com/news/google-to-invest-17b-in-first-wyoming-data-center-near-cheyenne",
+        "https://cowboystatedaily.com/2026/01/08/huge-cheyenne-data-center-grows-to-2-7-gigawatts-nearly-triple-state-power-use",
+        "https://www.gem.wiki/BFC_Power_and_Cheyenne_Power_Hub"
+      ],
+      "timelineEvents": [
+        {
+          "date": "2025-07-29",
+          "description": "Crusoe's Project Jade campus with Tallgrass gas power and carbon capture announced for the Switchgrass Industrial Park south of Cheyenne"
+        },
+        {
+          "date": "2026-01-08",
+          "description": "Project Jade campus plans reported to have grown to about 2.7 GW across the site"
+        },
+        {
+          "date": "2026-06-30",
+          "description": "Crusoe paused development of the Project Jade campus (June 2026)"
+        },
+        {
+          "date": "2026-11-05",
+          "description": "Google announced a $17 billion investment taking over the site as Project Tembo: four data halls on 716 acres, a 702 MW AEP/Bloom fuel-cell PPA with carbon capture, air cooling, and full build-out targeted for 2031"
+        }
+      ]
     }
   ],
-  "lastUpdated": "2026-11-09",
+  "lastUpdated": "2026-11-16",
   "attribution": "Data from Epoch AI Frontier Data Centers dataset (CC-BY). https://epoch.ai/data/frontier-data-centers"
 }
