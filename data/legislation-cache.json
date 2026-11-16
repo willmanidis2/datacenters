@@ -7178,8 +7178,8 @@
       "state": "NY",
       "title": "Responsible Data Center Development Act",
       "status": "enrolled",
-      "last_action_date": "2026-08-24",
-      "last_action": "60 state legislators sent a letter urging Gov. Hochul to sign the Responsible Data Center Development Act; still awaiting delivery to the Governor",
+      "last_action_date": "2026-11-10",
+      "last_action": "Still enrolled and awaiting delivery to Gov. Hochul; Sen. Kristen Gonzalez renewed the public push for a signature on November 10, 2026 as data center debate spread to the Rochester/Finger Lakes region",
       "relevance": 100,
       "url": "https://midhudsonnews.com/2026/08/24/state-lawmakers-urge-hochul-to-sign-data-center-regulation-bill/",
       "text_url": "",
@@ -8862,12 +8862,31 @@
       "session_end_date": "2026-12-31",
       "ai_summary": "New Jersey A5607 would create content and data privacy requirements for AI chatbot providers and treat chatbots as products subject to state product liability law, exposing violators to $5,000 per-violation penalties and enforcement by the state attorney general. Introduced October 5, 2026; drew national attention in early November 2026 as a novel product-liability approach to chatbot harms.",
       "introducer_party": "unknown"
+    },
+    {
+      "bill_id": 900113,
+      "bill_number": "HB 2888",
+      "state": "PA",
+      "title": "Hyperscale data center accountability: electricity procurement, usage disclosure, and community benefit requirements",
+      "status": "introduced",
+      "last_action_date": "2026-11-04",
+      "last_action": "Introduced November 4, 2026 and referred to the House Energy Committee; the two-year session ends November 30, 2026",
+      "relevance": 95,
+      "url": "https://www.palegis.us/legislation/bills/2025/hb2888",
+      "text_url": "",
+      "research_url": "",
+      "change_hash": "",
+      "search_query": "data center",
+      "category": "data_centers",
+      "session_end_date": "2026-11-30",
+      "ai_summary": "Pennsylvania HB 2888, introduced by Chester County lawmakers, targets hyperscale data centers. Operators would have to secure enough additional electricity supply to cover their full demand, disclose annual power and water consumption, and submit community-benefit plans committing at least $250 million in local investment, 200 prevailing-wage construction jobs and 50 permanent jobs. It sits in the House Energy Committee with the session ending November 30, 2026.",
+      "introducer_party": "D"
     }
   ],
-  "lastRefreshed": "2026-11-09T08:43:55.573Z",
+  "lastRefreshed": "2026-11-16T08:45:00.000Z",
   "queryTerms": [
     "\"data center\" AND (moratorium OR ban OR zoning OR legislation OR permit)",
     "\"artificial intelligence\" AND (data center OR computing OR infrastructure)"
   ],
-  "totalResults": 467
+  "totalResults": 468
 }
