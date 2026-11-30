@@ -8919,12 +8919,50 @@
       "session_end_date": "2027-06-01",
       "ai_summary": "Texas SB 338, filed November 12, 2026 by Sen. Charles Perry and fifteen co-authors, would add Utilities Code Sec. 39.920 regulating large-load data centers above roughly 75 MW. The bill covers cooling methods, grid interconnection, and water-use reporting with TCEQ enforcement, and conditions data center tax incentive agreements — limiting municipal property-tax abatements to no more than 50% of otherwise eligible property value, with termination and full recapture of lost tax revenue plus interest after a 180-day cure period for violations.",
       "introducer_party": "R"
+    },
+    {
+      "bill_id": 900116,
+      "bill_number": "S9408A",
+      "state": "NY",
+      "title": "Five-year moratorium on AI chatbot toys for children",
+      "status": "passed",
+      "last_action_date": "2026-11-25",
+      "last_action": "Signed by Gov. Hochul (reported November 25, 2026); takes effect 90 days after signing",
+      "relevance": 85,
+      "url": "https://www.nysenate.gov/legislation/bills/2025/S9408",
+      "text_url": "",
+      "research_url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york",
+      "change_hash": "",
+      "search_query": "AI chatbot toy ban",
+      "category": "ai_other",
+      "session_end_date": "2026-12-31",
+      "ai_summary": "S9408A (Gounardes) / A11144B (Kassay) bans the manufacture, distribution and sale of toys with embedded or integrated AI chatbots — such as talking stuffed animals, dolls and internet-connected robots — in New York for five years, making New York the second state after California to restrict AI toys. The state attorney general enforces the law, with civil penalties reported at up to $15,000 per violation per day; it takes effect 90 days after signing.",
+      "introducer_party": "D"
+    },
+    {
+      "bill_id": 900117,
+      "bill_number": "SB 293",
+      "state": "TX",
+      "title": "Repeal of data center sales tax exemptions",
+      "status": "introduced",
+      "last_action_date": "2026-11-09",
+      "last_action": "Filed by Senate Finance Chair Joan Huffman; received by the Secretary of the Senate November 9, 2026, for the 2027 regular session",
+      "relevance": 95,
+      "url": "https://legiscan.com/TX/research/SB293",
+      "text_url": "https://capitol.texas.gov/tlodocs/90R/billtext/pdf/SB00293I.pdf",
+      "research_url": "",
+      "change_hash": "",
+      "search_query": "data center sales tax exemption repeal Texas",
+      "category": "data_centers",
+      "session_end_date": "2027-06-01",
+      "ai_summary": "SB 293, filed by Senate Finance Committee Chair Joan Huffman for the 2027 session, would repeal Texas's sales tax exemptions for qualifying data centers and large data center projects. The exemption, originally estimated at $14.6 million for the 2014-15 biennium, is now projected to cost roughly $3.3 billion in 2028-29; 23 of the Senate's 31 members and members-elect signed on within a day of filing.",
+      "introducer_party": "R"
     }
   ],
-  "lastRefreshed": "2026-11-23T08:45:00.000Z",
+  "lastRefreshed": "2026-11-30T08:55:00.000Z",
   "queryTerms": [
     "\"data center\" AND (moratorium OR ban OR zoning OR legislation OR permit)",
     "\"artificial intelligence\" AND (data center OR computing OR infrastructure)"
   ],
-  "totalResults": 470
+  "totalResults": 472
 }
