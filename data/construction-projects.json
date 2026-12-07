@@ -2902,17 +2902,17 @@
       "users": [
         "Google DeepMind"
       ],
-      "powerMW": 0,
-      "capitalCostB": 0,
+      "powerMW": 207,
+      "capitalCostB": 6.55,
       "lat": 41.0309,
       "lng": -85.0536,
       "state": "Indiana",
       "stateId": "IN",
-      "status": "planned",
+      "status": "active",
       "address": "6015 Adams Center Road, Fort Wayne, IN 46806",
       "project": "",
-      "h100Equivalents": 0,
-      "notes": "Google's $2B data center campus on the southeast side of Fort Wayne, announced in April 2024. No AI-compute buildings are confirmed operational yet: Epoch AI assesses Building 2 as fully fitted with cooling towers and likely in fit-out/commissioning as of August 2026, and estimates it becomes operational around December 2026 (~207 MW at that point), with further buildings following through 2028.",
+      "h100Equivalents": 383022,
+      "notes": "Google's $2B data center campus on the southeast side of Fort Wayne, announced in April 2024. Epoch AI assesses Building 2 as operational as of December 1, 2026 (~207 MW total power, ~173 MW IT power, ~383,000 H100-equivalents, ~$6.55B capital cost) — the campus's first operational AI-compute building (Building 1, 'the H,' is likely not AI compute). Epoch estimates Building 3 operational around March 2027, with further buildings following roughly every five months through 2028 toward ~1 GW at full build.",
       "sources": [
         "https://epoch.ai/data/ai-data-centers",
         "https://www.thelocalfw.com/what-to-know-about-googles-plans-for-wetlands-in-fort-wayne/"
@@ -2937,6 +2937,10 @@
         {
           "date": "2026-08-19",
           "description": "Building 2 has all cooling towers installed and is likely undergoing fit-out and commissioning (Epoch AI assessment)."
+        },
+        {
+          "date": "2026-12-01",
+          "description": "Building 2 operational per Epoch AI's estimate (~207 MW total power, ~383k H100-equivalents); Building 3 estimated to follow around March 2027."
         }
       ]
     },
@@ -3193,8 +3197,8 @@
       "users": [
         "Google Cloud"
       ],
-      "powerMW": 93,
-      "capitalCostB": 2.92,
+      "powerMW": 185,
+      "capitalCostB": 5.83,
       "lat": 32.5299,
       "lng": -96.7998,
       "state": "Texas",
@@ -3202,8 +3206,8 @@
       "status": "active",
       "address": "330 Austin Blvd, Red Oak, TX 75154",
       "project": "",
-      "h100Equivalents": 108135,
-      "notes": "Google campus in Red Oak, Ellis County, south of Dallas — announced in 2023 as part of a $600M+ investment, first phase ~285,000 sq ft. Building 1 active per Epoch's assessment; Building 2 dry coolers nearly complete with the building still a construction zone and its substation complete.",
+      "h100Equivalents": 279434,
+      "notes": "Google campus in Red Oak, Ellis County, south of Dallas — announced in 2023 as part of a $600M+ investment, first phase ~285,000 sq ft. Building 1 active per Epoch's assessment since August 2025. Epoch AI assesses Building 2 as operational as of December 1, 2026, doubling the campus to ~185 MW total power (~154 MW IT power, ~279,000 H100-equivalents, ~$5.83B capital cost).",
       "sources": [
         "https://epoch.ai/data/data_centers/data_centers.csv",
         "https://www.datacenterdynamics.com/en/news/google-announces-plans-for-red-oak-data-center-campus-in-texas/"
@@ -3220,6 +3224,10 @@
         {
           "date": "2026-02-06",
           "description": "Building 1 appears active - the surrounding land is finished including the site entrance and the parking lot. The dry coolers for Building 2 are nearly complete although the building is still clearly a construction zone. The Building 2 substation also appears complete."
+        },
+        {
+          "date": "2026-12-01",
+          "description": "Building 2 operational per Epoch AI's estimate; campus at ~185 MW total power (~279k H100-equivalents)."
         }
       ]
     },
