@@ -225,7 +225,7 @@
       "address": "4800 90th St, Mount Pleasant, WI 53403",
       "project": "Microsoft AI WAN",
       "h100Equivalents": 445680,
-      "notes": "Set to be Microsoft's most powerful data center. Two-story buildings with GPU racks networked vertically and horizontally. On June 23, 2026 Microsoft announced it had completed construction of the first Mount Pleasant (Fairwater) datacenter ahead of schedule, with equipment brought online starting April 2026; a second adjacent datacenter is under construction, targeted for 2028. Epoch revised the operational figure down to ~442 MW for Building 1 alone; Building 2 is now estimated operational in February 2027, and the northwest area has been regraded for a revised 9-building design (Buildings 3-11) projected for 2028.",
+      "notes": "Set to be Microsoft's most powerful data center. Two-story buildings with GPU racks networked vertically and horizontally. On June 23, 2026 Microsoft announced it had completed construction of the first Mount Pleasant (Fairwater) datacenter ahead of schedule, with equipment brought online starting April 2026; a second adjacent datacenter is under construction, targeted for 2028. Epoch revised the operational figure down to ~442 MW for Building 1 alone; Building 2 is now estimated operational in February 2027, and the northwest area has been regraded for a revised 9-building design (Buildings 3-11) projected for 2028. In late 2026 Microsoft scaled back the Mount Pleasant campus plan from nine buildings to seven larger ones.",
       "sources": [
         "https://blogs.microsoft.com/blog/2025/09/18/inside-the-worlds-most-powerful-ai-datacenter/",
         "https://news.microsoft.com/source/2026/06/23/",
@@ -251,6 +251,10 @@
         {
           "date": "2026-06-23",
           "description": "Microsoft announces completion of the first Mount Pleasant Fairwater datacenter, ahead of schedule"
+        },
+        {
+          "date": "2026-10-23",
+          "description": "Satellite imagery shows Building 2’s roof complete and most of its cooling equipment installed, with framing in place for remaining fans; in Area 2, site preparation and foundation work continue and the northern substation has advanced. Microsoft has reduced the Mount Pleasant campus plan from nine to seven larger buildings."
         }
       ]
     },
@@ -842,6 +846,14 @@
         {
           "date": "2026-04-16",
           "description": "Building 1's generators are still only about halfway in place, and ~1/2 the cooling towers are still under construction. Building 2 roofing has been completed, and visible foundations have been built for cooling towers and generators."
+        },
+        {
+          "date": "2026-08-31",
+          "description": "Satellite imagery shows Building 1 nearing completion with all cooling installed; Building 2 installing cooling and backup power (structures for 6 of an eventual ~12 cooling towers); Building 3 roof finished and near ready for cooling and backup power install; ground cleared south of Building 3 that could accommodate a fourth building."
+        },
+        {
+          "date": "2026-10-23",
+          "description": "Satellite imagery shows Building 1 almost externally complete with cooling towers, water tanks and a finished substation, though only about half its backup generators are installed (unchanged since December 2025, suggesting phased commissioning); Building 2 still under construction with cooling and backup power going in on both sides; Building 3 roof finished but no cooling towers yet; the Building 4 lot is in use as a laydown yard."
         }
       ]
     },
@@ -1029,6 +1041,10 @@
         {
           "date": "2026-06-25",
           "description": "Gov. Landry signs an executive order to protect Louisiana utility customers from data-center-driven cost increases while still promoting data center development"
+        },
+        {
+          "date": "2026-09-19",
+          "description": "Satellite imagery shows Buildings 1-3 complete with cooling install nearing completion; Building 4 under construction; Building 5 roof almost complete with cooling install continuing; Building 6 roof complete and cooling nearly done; Building 7 roof and cooling near completion; Building 8 and its cooling under construction; outline visible for Building 9."
         }
       ]
     },
@@ -1069,6 +1085,10 @@
         {
           "date": "2026-04-16",
           "description": "Progress is made on all buildings, Building 1 and 2 specically have begun to install cooling structures. The substation expansion seems to be nearing completion."
+        },
+        {
+          "date": "2026-09-20",
+          "description": "Satellite imagery shows progress on all buildings: Buildings 1 and 2 have fully installed cooling units and are adding backup generators; battery storage (BESS/UPS) collections added around the site and foundations laid for a gas power generation facility west of the buildings. Epoch pushed its full-operability estimate for Buildings 1-2 beyond end of 2026 by about three months."
         }
       ]
     },
@@ -3382,11 +3402,12 @@
       "address": "~747 acres adjacent to Apache Generating Station along US-191, unincorporated Cochise County, AZ 85625",
       "project": "Apache Station Data Center (Tombstone Resources LLC)",
       "h100Equivalents": 0,
-      "notes": "Special use application filed November 2, 2026 by Tombstone Resources LLC; SpaceX representatives confirmed the company is behind the project at a November 4 community meeting, saying the application was filed under another name to avoid outside attention. Up to nine data center buildings totaling ~6,000 MW at full build-out (phase one ~1,500 MW, applicant figures, not independently verified) — the largest data center proposal in Arizona. Dry (air) cooling, large battery energy storage system, ~$3.6 billion planned power infrastructure spend; land purchased from Arizona Electric Power Cooperative (AEPCO), which would also supply power from the adjacent Apache Generating Station. Application claims ~1,000 permanent jobs. Cochise County Planning and Zoning Commission public hearing set for December 9, 2026 in Bisbee (decision final unless appealed to the Board of Supervisors); over 1,000 residents have signed an opposing petition. Coordinates anchored on the adjacent Apache Generating Station (OSM); exact parcel boundary not yet published.",
+      "notes": "Special use application filed November 2, 2026 by Tombstone Resources LLC; SpaceX representatives confirmed the company is behind the project at a November 4 community meeting, saying the application was filed under another name to avoid outside attention. Up to nine data center buildings totaling ~6,000 MW at full build-out (phase one ~1,500 MW, applicant figures, not independently verified) — the largest data center proposal in Arizona. Dry (air) cooling, large battery energy storage system, ~$3.6 billion planned power infrastructure spend; land purchased from Arizona Electric Power Cooperative (AEPCO), which would also supply power from the adjacent Apache Generating Station. Application claims ~1,000 permanent jobs. Cochise County Planning and Zoning Commission public hearing set for December 9, 2026 in Bisbee (decision final unless appealed to the Board of Supervisors); over 1,000 residents have signed an opposing petition. Coordinates anchored on the adjacent Apache Generating Station (OSM); exact parcel boundary not yet published. On December 9, 2026 the county Planning and Zoning Commission approved special use authorization SU26-22 by a 7-2 vote despite heavy public opposition and a letter from AG Kris Mayes urging delay; a separate county development agreement approved by the supervisors is required before building permits, with construction targeted for spring 2027.",
       "sources": [
         "https://www.kjzz.org/business/2026-11-03/largest-data-center-proposal-in-arizona-heads-to-cochise-county-1st-community-meeting-scheduled",
         "https://www.azfamily.com/2026/11/05/spacex-behind-proposed-data-center-cochise-county/",
-        "https://www.datacenterdynamics.com/en/news/spacexai-data-center-arizona-cochise-county-elon-musk/"
+        "https://www.datacenterdynamics.com/en/news/spacexai-data-center-arizona-cochise-county-elon-musk/",
+        "https://www.kjzz.org/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback"
       ],
       "timelineEvents": [
         {
@@ -3396,6 +3417,10 @@
         {
           "date": "2026-11-04",
           "description": "SpaceX confirms it is behind the project at a community meeting, pitching ~6 GW at full build-out, dry cooling, battery storage and ~$3.6B in power infrastructure"
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Cochise County Planning and Zoning Commission votes 7-2 near midnight, after an 8+ hour meeting in Bisbee, to approve special use authorization SU26-22 for the ~6 GW, ~$50B Colossus 3 campus with the 13 county-staff conditions plus two more; SpaceX still needs a development agreement approved by the Board of Supervisors before its first building permit, and targets construction start in spring 2027."
         }
       ]
     },
@@ -3628,8 +3653,46 @@
           "description": "Rooftop cooling installation continues; construction vehicles still present, building not yet operational (satellite imagery)"
         }
       ]
+    },
+    {
+      "name": "Nscale Monarch Compute Campus",
+      "owner": "Nscale",
+      "users": [
+        "Anthropic"
+      ],
+      "powerMW": 460,
+      "capitalCostB": 0,
+      "lat": 38.91527,
+      "lng": -82.11208,
+      "state": "West Virginia",
+      "stateId": "WV",
+      "status": "planned",
+      "address": "2,250-acre site along the Ohio River north of Point Pleasant, Mason County, WV",
+      "project": "Monarch Compute Campus",
+      "h100Equivalents": 0,
+      "notes": "Multi-phase AI campus acquired via Nscale’s purchase of American Intelligence & Power Corporation (AIPCorp), envisioned to scale to 8 GW with an initial ~2 GW phase previously targeted for the first half of 2028; powered off-grid by a behind-the-meter natural gas microgrid. Anthropic signed a reported ~$45B, six-year lease for 460 MW of capacity (Vera Rubin-class compute expected from end of 2027); an earlier March 2026 Microsoft letter of intent for 1.35 GW reportedly fell through over the summer. On December 9, 2026 Nscale began a \"managed ramp-down\" of construction, pausing the project while it secures financing; the company said on December 10 it intends to resume in 2027 once project financing is settled. powerMW reflects the contracted Anthropic capacity; capital cost not reliably reported (figures of $45-69B circulate for contract value and campus). Coordinates from Baxtel campus listing (reverse-geocoded to Mason County, WV).",
+      "sources": [
+        "https://www.constructiondive.com/news/anthropic-data-center-provider-nscale-pauses-west-virginia-project/877153/",
+        "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+        "https://www.datacenterdynamics.com/en/news/anthropic-signs-45bn-compute-capacity-agreement-with-nscale-report/",
+        "https://baxtel.com/campus/nscale-monarch-compute-campus"
+      ],
+      "timelineEvents": [
+        {
+          "date": "2026-03-16",
+          "description": "Nscale signs a letter of intent with Microsoft to provide 1.35 GW of AI compute at the Mason County site (deal reportedly fell through during summer 2026)"
+        },
+        {
+          "date": "2026-10-20",
+          "description": "Anthropic reported to have signed a ~$45B, six-year agreement for 460 MW of capacity at the Monarch Compute Campus, with reports of talks for a second similar deal"
+        },
+        {
+          "date": "2026-12-09",
+          "description": "Nscale begins a managed ramp-down of construction, pausing work while it secures project financing; it says on December 10 it intends to move forward in 2027 once financing is worked out"
+        }
+      ]
     }
   ],
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-14",
   "attribution": "Data from Epoch AI Frontier Data Centers dataset (CC-BY). https://epoch.ai/data/frontier-data-centers"
 }
